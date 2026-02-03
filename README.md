@@ -1,1 +1,1 @@
-# DEPI_DE_R4_TEAM.E
+#ETL Pipeline with Open Data (CSV → Parquet → BigQuery)
